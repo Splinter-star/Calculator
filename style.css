@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #101020, #252545);
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 340px;
+    padding: 25px;
+    background: #191927;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+.calculator h2 {
+    color: #7545dc;
+}
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.calculator-header h2 {
+    font-size: 22px;
+}
+
+.calculator-header span {
+    font-size: 9px;
+    color: #9999b5;
+    letter-spacing: 1px;
+}
+
+.display {
+    background: #10101a;
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#previous-operand {
+    color: #88889e;
+    font-size: 16px;
+    min-height: 22px;
+}
+
+#current-operand {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    background: #29293b;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #41415b;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.special {
+    background: #39314e;
+    color: #c6a5ff;
+}
+
+.operator {
+    background: #39314e;
+    color: #bd91ff;
+}
+
+.equal {
+    background: #8b5cf6;
+    color: white;
+    grid-row: span 2;
+    height: auto;
+}
+
+.equal:hover {
+    background: #7545dc;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.footer {
+    color: #77778d;
+    text-align: center;
+    font-size: 10px;
+    margin-top: 22px;
+}
+
+@media (max-width: 380px) {
+    .calculator {
+        width: 92%;
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
+
+#current-operand {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    text-align: right;
+    font-size: 30px;
+    font-weight: bold;
+}

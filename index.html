@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div class="calculator">
+
+        <h2>Modern Calculator</h2>
+
+        <!-- Calculator Display -->
+        <div class="display">
+            <input type="text" id="current-operand" readonly placeholder="0">
+        </div>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button class="special" onclick="clearCalculator()">AC</button>
+            <button class="special" onclick="deleteNumber()">DEL</button>
+            <button class="operator" onclick="chooseOperator('÷')">÷</button>
+            <button class="operator" onclick="chooseOperator('×')">×</button>
+
+            <button onclick="showNumber('7')">7</button>
+            <button onclick="showNumber('8')">8</button>
+            <button onclick="showNumber('9')">9</button>
+            <button class="operator" onclick="chooseOperator('-')">−</button>
+
+            <button onclick="showNumber('4')">4</button>
+            <button onclick="showNumber('5')">5</button>
+            <button onclick="showNumber('6')">6</button>
+            <button class="operator" onclick="chooseOperator('+')">+</button>
+
+            <button onclick="showNumber('1')">1</button>
+            <button onclick="showNumber('2')">2</button>
+            <button onclick="showNumber('3')">3</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button class="zero" onclick="showNumber('0')">0</button>
+            <button onclick="showNumber('.')">.</button>
+
+        </div>
+
+        <!-- <p class="footer">Designed with HTML, CSS & JavaScript</p> -->
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
